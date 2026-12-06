@@ -17,7 +17,6 @@
 
 **Designing AI agents that reason, use tools, collaborate, and turn complex workflows into useful products.**
 
-📍 China
 
 <p>
   <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent Development" />
