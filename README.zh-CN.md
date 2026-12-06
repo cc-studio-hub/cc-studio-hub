@@ -36,15 +36,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" alt="小程序" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" alt="桌面端应用" />
+  <img src="https://img.shields.io/badge/Web_应用-2563EB?style=flat-square" alt="Web 应用" />
+  <img src="https://img.shields.io/badge/微信小程序-07C160?style=flat-square" alt="微信小程序" />
+  <img src="https://img.shields.io/badge/Electron_桌面应用-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 桌面应用" />
+  <img src="https://img.shields.io/badge/跨平台应用-475569?style=flat-square" alt="跨平台应用" />
 </p>
 
 </div>
@@ -57,7 +52,7 @@
 
 我喜欢把想法从需求推进到真正可用的产品：从数据与后端服务，到 Web 页面、小程序、桌面应用、系统集成和部署交付。
 
-目前最核心的方向是 **AI Agent 工程化与多智能体系统开发**，同时结合 Java、Python、.NET、前端开发和应用交付经验，让 Agent 不止能对话，还能调用工具、连接业务系统并完成实际任务。
+目前最核心的方向是 **AI Agent 工程化与多智能体系统开发**，同时结合应用架构、后端服务、前端交互和产品交付经验，让 Agent 不止能对话，还能调用工具、连接业务系统并完成实际任务。
 
 - 🤖 设计和实践 AI Agent、工具调用、MCP 集成与多智能体协作。
 - 🧩 将大模型连接到 API、数据库、开发工具和真实业务流程。
@@ -76,7 +71,7 @@
 实践基于角色分工的 Agent 团队，让需求分析、后端开发、前端开发、测试、代码审查和交付形成协作流程。
 
 ### 全栈与应用开发
-覆盖后端服务、Web 前端、小程序和桌面端应用开发，使用 Java、Python、.NET、JavaScript/TypeScript、Vue、SQL 等技术完成从服务端到用户界面的产品实现。
+覆盖后端服务、Web 应用、微信小程序和 Electron 桌面应用，能够围绕实际需求完成从服务端到用户界面的完整产品交付。
 
 ### 工程交付
 结合 Linux、Docker、Git、CI/CD、自动化和验证流程，让应用更容易部署、运行和持续改进。
@@ -101,22 +96,12 @@
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
 </p>
 
-### 全栈工程技术
+### 应用开发与交付平台
 <p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-</p>
-
-### 应用平台与基础设施
-<p>
-  <img src="https://img.shields.io/badge/Web_Applications-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" />
+  <img src="https://img.shields.io/badge/Web_应用-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/微信小程序-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/Electron_桌面应用-47848F?style=flat-square&logo=electron&logoColor=white" />
+  <img src="https://img.shields.io/badge/跨平台应用-475569?style=flat-square" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
@@ -168,7 +153,7 @@
 
 | 方向 | 涉及内容 |
 | --- | --- |
-| 全栈开发 | Java、Python、.NET、JavaScript/TypeScript、Vue、Web 应用、小程序、桌面端应用 |
+| 应用开发 | AI 应用、后端服务、Web 应用、微信小程序、Electron 桌面应用、跨平台交付 |
 | 数据库工程 | SQL 设计、复杂关联、聚合统计、查询优化、MySQL、Oracle、Redis |
 | 数据应用 | 驾驶舱接口、指标统计、报表查询、数据一致性、导出流程 |
 | 基础设施 | Linux、Docker、应用部署、日志、环境配置、CI/CD |
