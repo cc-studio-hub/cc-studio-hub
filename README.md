@@ -36,15 +36,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" alt="Mini Programs" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" alt="Desktop Applications" />
+  <img src="https://img.shields.io/badge/Web_Apps-2563EB?style=flat-square" alt="Web Applications" />
+  <img src="https://img.shields.io/badge/WeChat_Mini_Program-07C160?style=flat-square" alt="WeChat Mini Program" />
+  <img src="https://img.shields.io/badge/Electron_Desktop-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron Desktop Applications" />
+  <img src="https://img.shields.io/badge/Cross--Platform-475569?style=flat-square" alt="Cross-platform Applications" />
 </p>
 
 </div>
@@ -57,7 +52,7 @@ I'm a full-stack software developer working across AI applications, backend serv
 
 I enjoy taking ideas from requirements to finished products — from data and backend services to web interfaces, mini programs, desktop applications, integrations, and deployment.
 
-My main focus is **AI Agent engineering**: building tool-using agents, multi-agent workflows, MCP integrations, and practical AI systems. I draw on experience across Java, Python, .NET, frontend development, and application delivery to make those systems practical and reliable.
+My main focus is **AI Agent engineering**: building tool-using agents, multi-agent workflows, MCP integrations, and practical AI systems. I combine experience across application architecture, backend services, frontend interfaces, and product delivery to make those systems practical and reliable.
 
 - 🤖 Building and experimenting with AI Agent workflows, tool calling, MCP integrations, and multi-agent collaboration.
 - 🧩 Connecting LLMs to APIs, databases, developer tools, and real business processes.
@@ -76,7 +71,7 @@ Connecting models such as OpenAI, Claude, and Gemini with APIs, databases, local
 Experimenting with role-based agent teams for requirement analysis, backend implementation, frontend development, testing, code review, and delivery.
 
 ### Full-Stack & Application Engineering
-Building applications across backend services, web frontends, mini programs, and desktop software. Working with Java, Python, .NET, JavaScript/TypeScript, Vue, SQL, and common application frameworks.
+Building complete products across backend services, web applications, WeChat Mini Programs, and cross-platform desktop software with Electron.
 
 ### Engineering & Delivery
 Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make applications easier to deploy, operate, and improve.
@@ -101,22 +96,12 @@ Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make 
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
 </p>
 
-### Full-Stack Engineering
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-</p>
-
-### Application Platforms
+### Application Development & Platforms
 <p>
   <img src="https://img.shields.io/badge/Web_Applications-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" />
+  <img src="https://img.shields.io/badge/WeChat_Mini_Program-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/Electron_Desktop-47848F?style=flat-square&logo=electron&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cross--Platform_Apps-475569?style=flat-square" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
@@ -168,7 +153,7 @@ Browse the complete public repository list for experiments, references, and proj
 
 | Area | Topics |
 | --- | --- |
-| Full-Stack Development | Java, Python, .NET, JavaScript/TypeScript, Vue, web applications, mini programs, desktop applications |
+| Application Development | AI applications, backend services, web applications, WeChat Mini Programs, Electron desktop applications, cross-platform delivery |
 | Database Engineering | SQL design, complex joins, aggregation, query optimization, MySQL, Oracle, Redis |
 | Data Applications | Dashboard APIs, statistics, reporting, data consistency, export workflows |
 | Infrastructure | Linux, Docker, application deployment, logs, environment configuration, CI/CD |
