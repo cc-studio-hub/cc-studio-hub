@@ -8,9 +8,9 @@
 
 # Hi, I'm Wang Tiecheng 👋
 
-### Software Developer · Backend Engineer · AI Builder
+### AI Agent Developer · Backend Engineer · Multi-Agent Systems
 
-**Turning real-world problems into reliable software, useful tools, and AI-powered workflows.**
+**Designing AI agents that reason, use tools, collaborate, and turn complex workflows into useful products.**
 
 📍 China
 
@@ -20,12 +20,11 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent Development" />
+  <img src="https://img.shields.io/badge/Multi--Agent-334155?style=flat-square&logo=dependabot&logoColor=white" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="Retrieval-Augmented Generation" />
+  <img src="https://img.shields.io/badge/Tool_Calling-475569?style=flat-square" alt="Tool Calling" />
 </p>
 
 <p>
@@ -33,7 +32,18 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
-  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" alt="OpenCode" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 </div>
@@ -46,67 +56,62 @@ I'm a software developer focused on backend engineering, data systems, and pract
 
 I enjoy taking a problem from its first requirement to a working solution: understanding the business context, designing the data model and APIs, implementing the service, optimizing queries, and making the result deployable and maintainable.
 
-My day-to-day interests sit at the intersection of **backend systems, database engineering, developer tools, and AI-assisted software development**.
+My main focus is **AI Agent engineering**: building tool-using agents, multi-agent workflows, MCP integrations, and practical AI systems. I also bring a backend engineering foundation to make those systems reliable, observable, and useful in real applications.
 
-- 🔭 Building backend platforms, reusable engineering foundations, and practical developer tools.
-- 🧠 Exploring AI agents, MCP integrations, multi-agent collaboration, and persistent knowledge workflows.
-- ⚙️ Interested in database performance, system reliability, automation, and clean engineering practices.
-- 🌱 Learning continuously by building, testing, documenting, and improving real projects.
+- 🤖 Building and experimenting with AI Agent workflows, tool calling, MCP integrations, and multi-agent collaboration.
+- 🧩 Connecting LLMs to APIs, databases, developer tools, and real business processes.
+- ⚙️ Applying backend engineering, data modeling, and automation to make AI systems dependable.
+- 🌱 Learning through hands-on prototypes, integration, evaluation, and iteration.
 
 ## 🎯 What I Focus On
 
-### Backend Engineering
-Designing maintainable services and business systems with Java, Spring Boot, MyBatis, REST APIs, and modular architecture.
+### AI Agent Engineering
+Designing agents that can understand goals, plan steps, call tools, use context, collaborate with other agents, and verify results. Interested in agent orchestration, task delegation, memory, and human-in-the-loop workflows.
 
-### Database & Data Engineering
-Working with relational data, SQL performance, data consistency, reporting queries, and database migration across MySQL and Oracle environments. Redis is part of my toolkit for caching and supporting application workflows.
+### LLM & MCP Integration
+Connecting models such as OpenAI, Claude, and Gemini with APIs, databases, local tools, and external services through structured tool calling and MCP servers.
 
-### AI Application Development
-Connecting LLMs with tools and real workflows. Exploring agent orchestration, MCP servers, retrieval workflows, prompt design, and AI-assisted development.
+### Multi-Agent Systems
+Experimenting with role-based agent teams for requirement analysis, backend implementation, frontend development, testing, code review, and delivery.
 
-### DevOps & Delivery
-Making applications easier to run and maintain with Linux, Docker, Git, CI/CD, deployment scripts, and practical troubleshooting.
+### Backend & Data Engineering
+Building the reliable foundation behind AI applications with Java, Spring Boot, MyBatis, SQL, MySQL, Oracle, and Redis. Focused on API design, data consistency, query performance, and service maintainability.
 
-### Developer Productivity
-Building reusable foundations, automation scripts, documentation, and small tools that remove repetitive work.
+### Engineering & Delivery
+Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make applications easier to deploy, operate, and improve.
 
 ## 🧰 Tech Stack & Tools
 
-### Languages
+### AI Agent & LLM
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Multi--Agent-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tool_Calling-475569?style=flat-square" />
 </p>
 
-### Backend & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/Microservices-4B5563?style=flat-square" />
-</p>
-
-### Databases & Infrastructure
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-### AI & Developer Tools
+### Models & AI Development Tools
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
-  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+</p>
+
+### Engineering Stack
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
 ## ⭐ Featured Projects
@@ -171,17 +176,19 @@ Browse the complete public repository list for experiments, references, and proj
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=transparent" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cc-studio-hub&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used languages" />
+  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="Contribution streak" />
-</div>
+<p align="center">
+  <a href="https://github.com/cc-studio-hub?tab=overview">View contribution activity on GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cc-studio-hub?tab=repositories">Explore repositories</a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=flat-square&label=Followers" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=flat-square&label=Stars" alt="GitHub stars" />
+</p>
 
 ## 🚀 Currently Exploring
 
