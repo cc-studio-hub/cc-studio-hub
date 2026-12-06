@@ -3,6 +3,11 @@
   个人主页: https://github.com/cc-studio-hub
   语言: 简体中文
 -->
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 
 <div align="center">
 
@@ -13,11 +18,6 @@
 **专注构建能够理解目标、调用工具、自主协作并完成复杂任务的 AI Agent 系统。**
 
 📍 中国
-
-<p>
-  <a href="README.md">English</a> ·
-  <a href="README.zh-CN.md">简体中文</a>
-</p>
 
 <p>
   <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent 开发" />
