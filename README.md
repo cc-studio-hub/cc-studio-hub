@@ -3,6 +3,11 @@
   Profile: https://github.com/cc-studio-hub
   Language: English
 -->
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 
 <div align="center">
 
@@ -13,11 +18,6 @@
 **Designing AI agents that reason, use tools, collaborate, and turn complex workflows into useful products.**
 
 📍 China
-
-<p>
-  <a href="README.md">English</a> ·
-  <a href="README.zh-CN.md">简体中文</a>
-</p>
 
 <p>
   <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent Development" />
