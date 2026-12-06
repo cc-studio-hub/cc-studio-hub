@@ -192,7 +192,9 @@
 ## 🤝 联系与交流
 
 - GitHub：[@cc-studio-hub](https://github.com/cc-studio-hub)
-- 个人网站：[CC SPACE](https://cc-ai.website/)\n- 个人作品：[CC SPACE / 项目与实践](https://cc-ai.website/projects)\n- 源码仓库：[全部公开仓库](https://github.com/cc-studio-hub?tab=repositories)
+- 个人网站：[CC SPACE](https://cc-ai.website/)
+- 个人作品：[CC SPACE / 项目与实践](https://cc-ai.website/projects)
+- 源码仓库：[全部公开仓库](https://github.com/cc-studio-hub?tab=repositories)
 
 欢迎浏览仓库、提交 Issue，或交流技术想法。
 
