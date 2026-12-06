@@ -41,6 +41,11 @@
   <img src="https://img.shields.io/badge/跨平台应用-475569?style=flat-square" alt="跨平台应用" />
 </p>
 
+<p>
+  <a href="https://cc-ai.website/"><img src="https://img.shields.io/badge/CC_SPACE-个人数字空间-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CC SPACE" /></a>
+  <a href="https://cc-ai.website/projects"><img src="https://img.shields.io/badge/探索-我的项目-0F766E?style=for-the-badge&logo=rocket&logoColor=white" alt="项目展示" /></a>
+</p>
+
 </div>
 
 ---
@@ -108,45 +113,30 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
-## ⭐ 精选项目
+## ⭐ 个人作品精选
 
-这里挑选了一些覆盖后端基础设施、数据库工具、AI 资源和知识整理方向的仓库。
+我的个人产品、独立项目和实践作品统一展示在 **[CC SPACE · 项目与实践](https://cc-ai.website/projects)**，包含项目介绍、体验入口和实践方向。下面是目前展示的 5 个项目：
 
-| 项目 | 项目介绍 | 主要方向 |
+| 项目 | 项目介绍 | 方向 |
 | --- | --- | --- |
-| [scaffold-master](https://github.com/cc-studio-hub/scaffold-master) | 基于 Spring Boot + Vue 3 的通用后台管理底座，包含认证、权限、组织管理、日志和代码生成骨架。 | Java · Spring Boot · Vue 3 · MySQL |
-| [dbx](https://github.com/cc-studio-hub/dbx) | 数据库工作台项目，提供多种数据库连接能力，并覆盖桌面端、Docker、CLI、AI 助手和 MCP Server 等工作流。 | 数据库 · AI · MCP |
-| [HowToLiveBetter](https://github.com/cc-studio-hub/HowToLiveBetter) | 结构化实用指南，覆盖健康、个人财务、法律、工作和日常决策，并整理参考来源与证据说明。 | 知识管理 · 研究 · Markdown |
-| [ai-money-maker-handbook](https://github.com/cc-studio-hub/ai-money-maker-handbook) | AI 相关商业思路、工具、资源和实用副业方向的资料合集。 | AI · 研究 · 知识整理 |
-| [mall](https://github.com/cc-studio-hub/mall) | 电商平台代码，覆盖商品、订单、促销、内容和会员管理等业务模块。 | Java · Spring · MySQL |
-| [mall-admin-web](https://github.com/cc-studio-hub/mall-admin-web) | mall 项目配套的 Vue 管理后台前端。 | Vue · JavaScript |
-| [mall-app-web](https://github.com/cc-studio-hub/mall-app-web) | 基于 uni-app 的电商移动端前端，覆盖商品浏览和用户业务流程。 | uni-app · Vue |
-
-> mall 相关仓库基于上游 [macrozheng/mall](https://github.com/macrozheng/mall) 项目。具体来源、贡献和授权信息请以各仓库的许可证及提交历史为准。
-
-## 🗂️ 项目与开源
-
-### 后端平台与业务系统
-- **[scaffold-master](https://github.com/cc-studio-hub/scaffold-master)** —— 用于构建 Spring Boot + Vue 管理系统的通用工程底座。
-- **[mall](https://github.com/cc-studio-hub/mall)** —— 电商后台业务模块与业务域实现。
-- **[mall-admin-web](https://github.com/cc-studio-hub/mall-admin-web)** —— 管理端前端。
-- **[mall-app-web](https://github.com/cc-studio-hub/mall-app-web)** —— 基于 uni-app 的移动端前端。
-
-### AI、数据与开发工作流
-- **[dbx](https://github.com/cc-studio-hub/dbx)** —— 覆盖桌面端、Docker、CLI、AI 助手和 MCP 能力的数据库工作台项目。
-- **[ai-money-maker-handbook](https://github.com/cc-studio-hub/ai-money-maker-handbook)** —— AI 工具、产品思路与商业资源合集。
-
-### 知识与文档
-- **[HowToLiveBetter](https://github.com/cc-studio-hub/HowToLiveBetter)** —— 带有实用建议和来源参考的长期知识整理项目。
-
-### 探索更多
-更多实验、资料和进行中的项目，可以在公开仓库列表中查看。
+| [AI-Memory](https://cc-ai.website/projects/ai-memory) | 以 Markdown 管理可信知识源，结合 Python 与 SQLite 检索，让研发经验可追溯、可复用。 | 知识工程 · 检索系统 |
+| [天枢·企业级 AI 智能体平台](https://cc-ai.website/projects/tianshu-agent-demo) | 围绕目标输入、任务编排与资料管理，探索 AI 智能体的协作流程和交互体验。 | AI Agent · 多智能体 |
+| [天枢·创作神经网络看板](https://cc-ai.website/projects/tianshu-creator-dashboard) | 连接作品、方法、灵感与草稿，以可交互图谱探索创作资料之间的关系。 | AI 应用 · 知识图谱 |
+| [通用后台管理系统演示](https://cc-ai.website/projects/scaffold-master-demo) | 串联组织、用户、权限与操作审计，体验完整的后台管理流程。 | Web 应用 · 管理系统 |
+| [筑间·装修设计](https://cc-ai.website/projects/renovation) | 绘制户型、搭配家具家电、规划装修预算，在二维平面与三维漫游之间自由切换。 | 产品设计 · 3D 可视化 |
 
 <div align="center">
 
-[![查看全部仓库](https://img.shields.io/badge/查看-全部公开仓库-181717?style=for-the-badge&logo=github)](https://github.com/cc-studio-hub?tab=repositories)
+[![访问 CC SPACE](https://img.shields.io/badge/访问-CC_SPACE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cc-ai.website/)
+[![浏览全部项目](https://img.shields.io/badge/浏览-全部个人项目-0F766E?style=for-the-badge&logo=rocket&logoColor=white)](https://cc-ai.website/projects)
 
 </div>
+
+## 🗂️ 项目与开源
+
+个人作品介绍、产品预览和体验入口统一整理在 **[CC SPACE · 项目与实践](https://cc-ai.website/projects)**，欢迎前往查看目前展示的 5 个项目及详细介绍。
+
+源码与工程实验可以通过 [GitHub 公开仓库](https://github.com/cc-studio-hub?tab=repositories) 浏览。
 
 ## 🧠 技能与关注领域
 
@@ -202,7 +192,7 @@
 ## 🤝 联系与交流
 
 - GitHub：[@cc-studio-hub](https://github.com/cc-studio-hub)
-- 项目： [全部公开仓库](https://github.com/cc-studio-hub?tab=repositories)
+- 个人网站：[CC SPACE](https://cc-ai.website/)\n- 个人作品：[CC SPACE / 项目与实践](https://cc-ai.website/projects)\n- 源码仓库：[全部公开仓库](https://github.com/cc-studio-hub?tab=repositories)
 
 欢迎浏览仓库、提交 Issue，或交流技术想法。
 
