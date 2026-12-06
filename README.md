@@ -192,7 +192,9 @@ For source code and engineering experiments, browse the [public GitHub repositor
 ## 🤝 Connect
 
 - GitHub: [@cc-studio-hub](https://github.com/cc-studio-hub)
-- Personal website: [CC SPACE](https://cc-ai.website/)\n- Project showcase: [CC SPACE / Projects](https://cc-ai.website/projects)\n- Source code: [Public repositories](https://github.com/cc-studio-hub?tab=repositories)
+- Personal website: [CC SPACE](https://cc-ai.website/)
+- Project showcase: [CC SPACE / Projects](https://cc-ai.website/projects)
+- Source code: [Public repositories](https://github.com/cc-studio-hub?tab=repositories)
 
 Feel free to explore the repositories, open an issue, or share ideas.
 
