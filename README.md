@@ -8,7 +8,7 @@
 
 # Hi, I'm Wang Tiecheng 👋
 
-### AI Agent Developer · Backend Engineer · Multi-Agent Systems
+### AI Agent Developer · Full-Stack Engineer · Multi-Agent Systems
 
 **Designing AI agents that reason, use tools, collaborate, and turn complex workflows into useful products.**
 
@@ -53,11 +53,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a software developer focused on backend engineering, data systems, and practical AI applications.
+I'm a full-stack software developer working across AI applications, backend services, web frontends, mini programs, and desktop software.
 
-I enjoy taking a problem from its first requirement to a working solution: understanding the business context, designing the data model and APIs, implementing the service, optimizing queries, and making the result deployable and maintainable.
+I enjoy taking ideas from requirements to finished products — from data and backend services to web interfaces, mini programs, desktop applications, integrations, and deployment.
 
-My main focus is **AI Agent engineering**: building tool-using agents, multi-agent workflows, MCP integrations, and practical AI systems. I also bring a backend engineering foundation to make those systems reliable, observable, and useful in real applications.
+My main focus is **AI Agent engineering**: building tool-using agents, multi-agent workflows, MCP integrations, and practical AI systems. I draw on experience across Java, Python, .NET, frontend development, and application delivery to make those systems practical and reliable.
 
 - 🤖 Building and experimenting with AI Agent workflows, tool calling, MCP integrations, and multi-agent collaboration.
 - 🧩 Connecting LLMs to APIs, databases, developer tools, and real business processes.
@@ -75,8 +75,8 @@ Connecting models such as OpenAI, Claude, and Gemini with APIs, databases, local
 ### Multi-Agent Systems
 Experimenting with role-based agent teams for requirement analysis, backend implementation, frontend development, testing, code review, and delivery.
 
-### Backend & Data Engineering
-Building the reliable foundation behind AI applications with Java, Spring Boot, MyBatis, SQL, MySQL, Oracle, and Redis. Focused on API design, data consistency, query performance, and service maintainability.
+### Full-Stack & Application Engineering
+Building applications across backend services, web frontends, mini programs, and desktop software. Working with Java, Python, .NET, JavaScript/TypeScript, Vue, SQL, and common application frameworks.
 
 ### Engineering & Delivery
 Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make applications easier to deploy, operate, and improve.
@@ -101,15 +101,23 @@ Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make 
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
 </p>
 
-### Engineering Stack
+### Full-Stack Engineering
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+</p>
+
+### Application Platforms
+<p>
+  <img src="https://img.shields.io/badge/Web_Applications-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -160,7 +168,7 @@ Browse the complete public repository list for experiments, references, and proj
 
 | Area | Topics |
 | --- | --- |
-| Backend Development | Java, Spring Boot, MyBatis, REST API design, service layering, authentication, authorization |
+| Full-Stack Development | Java, Python, .NET, JavaScript/TypeScript, Vue, web applications, mini programs, desktop applications |
 | Database Engineering | SQL design, complex joins, aggregation, query optimization, MySQL, Oracle, Redis |
 | Data Applications | Dashboard APIs, statistics, reporting, data consistency, export workflows |
 | Infrastructure | Linux, Docker, application deployment, logs, environment configuration, CI/CD |
