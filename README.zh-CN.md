@@ -8,7 +8,7 @@
 
 # 你好，我是 Wang Tiecheng 👋
 
-### AI Agent 开发者 · 后端工程师 · 多智能体系统实践者
+### AI Agent 开发者 · 全栈工程师 · 多智能体系统实践者
 
 **专注构建能够理解目标、调用工具、自主协作并完成复杂任务的 AI Agent 系统。**
 
@@ -53,11 +53,11 @@
 
 ## 👨‍💻 关于我
 
-我是一名软件开发工程师，主要关注后端工程、数据系统和实用型 AI 应用。
+我是一名全栈软件开发工程师，开发方向覆盖 AI 应用、后端服务、Web 前端、小程序和桌面端软件。
 
-我喜欢把一个需求从想法推进到真正可用的解决方案：理解业务背景、梳理数据模型和接口、实现服务、优化 SQL，再让系统能够稳定部署和持续维护。
+我喜欢把想法从需求推进到真正可用的产品：从数据与后端服务，到 Web 页面、小程序、桌面应用、系统集成和部署交付。
 
-目前最核心的方向是 **AI Agent 工程化与多智能体系统开发**，同时以扎实的后端和数据工程能力作为底座，让 Agent 不止能对话，还能调用工具、连接业务系统并完成实际任务。
+目前最核心的方向是 **AI Agent 工程化与多智能体系统开发**，同时结合 Java、Python、.NET、前端开发和应用交付经验，让 Agent 不止能对话，还能调用工具、连接业务系统并完成实际任务。
 
 - 🤖 设计和实践 AI Agent、工具调用、MCP 集成与多智能体协作。
 - 🧩 将大模型连接到 API、数据库、开发工具和真实业务流程。
@@ -75,8 +75,8 @@
 ### 多智能体系统
 实践基于角色分工的 Agent 团队，让需求分析、后端开发、前端开发、测试、代码审查和交付形成协作流程。
 
-### 后端与数据工程
-使用 Java、Spring Boot、MyBatis、SQL、MySQL、Oracle 和 Redis，为 AI 应用构建可靠底座，关注接口设计、数据一致性、查询性能和服务可维护性。
+### 全栈与应用开发
+覆盖后端服务、Web 前端、小程序和桌面端应用开发，使用 Java、Python、.NET、JavaScript/TypeScript、Vue、SQL 等技术完成从服务端到用户界面的产品实现。
 
 ### 工程交付
 结合 Linux、Docker、Git、CI/CD、自动化和验证流程，让应用更容易部署、运行和持续改进。
@@ -101,15 +101,23 @@
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
 </p>
 
-### 工程技术栈
+### 全栈工程技术
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+</p>
+
+### 应用平台与基础设施
+<p>
+  <img src="https://img.shields.io/badge/Web_Applications-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mini_Programs-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/Desktop_Apps-475569?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -160,7 +168,7 @@
 
 | 方向 | 涉及内容 |
 | --- | --- |
-| 后端开发 | Java、Spring Boot、MyBatis、REST API 设计、服务分层、认证与权限 |
+| 全栈开发 | Java、Python、.NET、JavaScript/TypeScript、Vue、Web 应用、小程序、桌面端应用 |
 | 数据库工程 | SQL 设计、复杂关联、聚合统计、查询优化、MySQL、Oracle、Redis |
 | 数据应用 | 驾驶舱接口、指标统计、报表查询、数据一致性、导出流程 |
 | 基础设施 | Linux、Docker、应用部署、日志、环境配置、CI/CD |
