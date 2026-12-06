@@ -17,7 +17,6 @@
 
 **专注构建能够理解目标、调用工具、自主协作并完成复杂任务的 AI Agent 系统。**
 
-📍 中国
 
 <p>
   <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent 开发" />
