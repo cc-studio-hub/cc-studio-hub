@@ -41,6 +41,11 @@
   <img src="https://img.shields.io/badge/Cross--Platform-475569?style=flat-square" alt="Cross-platform Applications" />
 </p>
 
+<p>
+  <a href="https://cc-ai.website/"><img src="https://img.shields.io/badge/CC_SPACE-Personal_Digital_Space-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CC SPACE" /></a>
+  <a href="https://cc-ai.website/projects"><img src="https://img.shields.io/badge/Explore-My_Projects-0F766E?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore my projects" /></a>
+</p>
+
 </div>
 
 ---
@@ -110,43 +115,28 @@ Using Linux, Docker, Git, CI/CD, automation, and verification workflows to make 
 
 ## ⭐ Featured Projects
 
-A selection of repositories covering backend foundations, data tools, AI resources, and knowledge organization.
+My personal products and experiments are showcased on **[CC SPACE](https://cc-ai.website/projects)** — a dedicated space for project introductions, live demos, and explorations. These are selected highlights:
 
-| Project | Description | Main Focus |
+| Project | What it does | Focus |
 | --- | --- | --- |
-| [scaffold-master](https://github.com/cc-studio-hub/scaffold-master) | A reusable Spring Boot + Vue 3 admin foundation, with authentication, permissions, organization management, logs, and code-generation scaffolding. | Java · Spring Boot · Vue 3 · MySQL |
-| [dbx](https://github.com/cc-studio-hub/dbx) | A database workspace project featuring broad database connectivity, desktop and Docker workflows, CLI, AI assistant, and MCP server capabilities. | Database · AI · MCP |
-| [HowToLiveBetter](https://github.com/cc-studio-hub/HowToLiveBetter) | A structured practical guide covering health, personal finance, law, work, and everyday decisions, with references and evidence notes. | Knowledge · Research · Markdown |
-| [ai-money-maker-handbook](https://github.com/cc-studio-hub/ai-money-maker-handbook) | A collection of AI-related business ideas, tools, resources, and practical approaches to side projects. | AI · Research · Knowledge |
-| [mall](https://github.com/cc-studio-hub/mall) | An e-commerce platform codebase covering product, order, promotion, content, and member-management modules. | Java · Spring · MySQL |
-| [mall-admin-web](https://github.com/cc-studio-hub/mall-admin-web) | The Vue-based administration frontend associated with the mall project. | Vue · JavaScript |
-| [mall-app-web](https://github.com/cc-studio-hub/mall-app-web) | A uni-app mobile frontend for e-commerce browsing and user workflows. | uni-app · Vue |
-
-> The mall repositories are based on the upstream [macrozheng/mall](https://github.com/macrozheng/mall) project. Please refer to each repository's license and history for attribution and contribution details.
-
-## 🗂️ Projects & Open Source
-
-### Backend Platforms & Business Systems
-- **[scaffold-master](https://github.com/cc-studio-hub/scaffold-master)** — A reusable foundation for building Spring Boot + Vue administration systems.
-- **[mall](https://github.com/cc-studio-hub/mall)** — E-commerce backend modules and business-domain implementation.
-- **[mall-admin-web](https://github.com/cc-studio-hub/mall-admin-web)** — Administration-side frontend.
-- **[mall-app-web](https://github.com/cc-studio-hub/mall-app-web)** — Mobile-side frontend built with uni-app.
-
-### AI, Data & Developer Workflows
-- **[dbx](https://github.com/cc-studio-hub/dbx)** — Database workspace with desktop, Docker, CLI, AI assistant, and MCP capabilities.
-- **[ai-money-maker-handbook](https://github.com/cc-studio-hub/ai-money-maker-handbook)** — AI tools, product ideas, and business-resource collection.
-
-### Knowledge & Documentation
-- **[HowToLiveBetter](https://github.com/cc-studio-hub/HowToLiveBetter)** — A long-form, structured knowledge base with practical recommendations and source references.
-
-### Explore More
-Browse the complete public repository list for experiments, references, and projects in progress.
+| [AI-Memory](https://cc-ai.website/projects/ai-memory) | A traceable, reusable knowledge system built around Markdown, Python, and SQLite search. | Knowledge Engineering · Retrieval |
+| [Tianshu Agent Platform](https://cc-ai.website/projects/tianshu-agent-demo) | An enterprise-oriented AI Agent experience exploring goal input, task orchestration, and agent collaboration. | AI Agent · Multi-Agent |
+| [Tianshu Creative Neural Dashboard](https://cc-ai.website/projects/tianshu-creator-dashboard) | An interactive graph connecting works, methods, inspirations, and drafts. | AI Applications · Knowledge Graph |
+| [Admin System Demo](https://cc-ai.website/projects/scaffold-master-demo) | A full admin workflow demo covering organizations, users, permissions, and audit trails. | Web Application · Admin Systems |
+| [Zhujian Renovation Design](https://cc-ai.website/projects/renovation) | A home-design experience for floor plans, furniture, budgets, and 3D walkthroughs. | Product Design · 3D Visualization |
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/Explore-All%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/cc-studio-hub?tab=repositories)
+[![Visit CC SPACE](https://img.shields.io/badge/Visit-CC_SPACE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cc-ai.website/)
+[![Explore all projects](https://img.shields.io/badge/Explore-All_Projects-0F766E?style=for-the-badge&logo=rocket&logoColor=white)](https://cc-ai.website/projects)
 
 </div>
+
+## 🗂️ Projects & Open Source
+
+I keep project introductions, product previews, and live experiences together on **[CC SPACE · Projects](https://cc-ai.website/projects)**. Visit the showcase to explore the five projects and their details.
+
+For source code and engineering experiments, browse the [public GitHub repositories](https://github.com/cc-studio-hub?tab=repositories).
 
 ## 🧠 Skills & Focus Areas
 
@@ -202,7 +192,7 @@ Browse the complete public repository list for experiments, references, and proj
 ## 🤝 Connect
 
 - GitHub: [@cc-studio-hub](https://github.com/cc-studio-hub)
-- Projects: [Public repositories](https://github.com/cc-studio-hub?tab=repositories)
+- Personal website: [CC SPACE](https://cc-ai.website/)\n- Project showcase: [CC SPACE / Projects](https://cc-ai.website/projects)\n- Source code: [Public repositories](https://github.com/cc-studio-hub?tab=repositories)
 
 Feel free to explore the repositories, open an issue, or share ideas.
 
