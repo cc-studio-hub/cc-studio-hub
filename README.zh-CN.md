@@ -8,9 +8,9 @@
 
 # 你好，我是 Wang Tiecheng 👋
 
-### 软件开发工程师 · 后端开发 · AI 应用探索者
+### AI Agent 开发者 · 后端工程师 · 多智能体系统实践者
 
-**把真实问题转化为可靠的软件、实用工具和 AI 驱动的工作流。**
+**专注构建能够理解目标、调用工具、自主协作并完成复杂任务的 AI Agent 系统。**
 
 📍 中国
 
@@ -20,12 +20,11 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" alt="AI Agent 开发" />
+  <img src="https://img.shields.io/badge/Multi--Agent-334155?style=flat-square" alt="多智能体系统" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Tool_Calling-475569?style=flat-square" alt="工具调用" />
 </p>
 
 <p>
@@ -33,7 +32,18 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
-  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" alt="OpenCode" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 </div>
@@ -46,67 +56,62 @@
 
 我喜欢把一个需求从想法推进到真正可用的解决方案：理解业务背景、梳理数据模型和接口、实现服务、优化 SQL，再让系统能够稳定部署和持续维护。
 
-我长期关注的方向是 **后端系统、数据库工程、开发者工具与 AI 辅助软件开发**。
+目前最核心的方向是 **AI Agent 工程化与多智能体系统开发**，同时以扎实的后端和数据工程能力作为底座，让 Agent 不止能对话，还能调用工具、连接业务系统并完成实际任务。
 
-- 🔭 正在构建后端平台、可复用工程底座和实用开发工具。
-- 🧠 持续探索 AI Agent、MCP 集成、多智能体协作和长期知识管理。
-- ⚙️ 关注数据库性能、系统稳定性、自动化和工程质量。
-- 🌱 通过实际项目持续学习，在开发、测试、文档和迭代中积累经验。
+- 🤖 设计和实践 AI Agent、工具调用、MCP 集成与多智能体协作。
+- 🧩 将大模型连接到 API、数据库、开发工具和真实业务流程。
+- ⚙️ 结合后端工程、数据建模和自动化，提升 AI 系统的可靠性。
+- 🌱 通过原型构建、系统集成、效果验证和持续迭代不断学习。
 
-## 🎯 关注方向
+## 🎯 核心关注方向
 
-### 后端工程
-使用 Java、Spring Boot、MyBatis、REST API 和模块化架构，构建清晰、易维护的业务服务。
+### AI Agent 工程化
+构建能够理解目标、规划步骤、调用工具、使用上下文、与其他 Agent 协作并验证结果的智能体。重点关注 Agent 编排、任务拆解、记忆机制和人在回路中的协作方式。
 
-### 数据库与数据工程
-关注关系型数据建模、SQL 性能、数据一致性、统计报表，以及 MySQL、Oracle 等数据库环境下的数据迁移与兼容。Redis 用于缓存和应用工作流支持。
+### 大模型与 MCP 集成
+将 OpenAI、Claude、Gemini 等模型连接到 API、数据库、本地工具和外部服务，通过结构化工具调用与 MCP Server 打通真实工作流。
 
-### AI 应用开发
-将大语言模型与工具、业务流程连接起来，探索 Agent 编排、MCP Server、检索工作流、提示词设计和 AI 辅助开发。
+### 多智能体系统
+实践基于角色分工的 Agent 团队，让需求分析、后端开发、前端开发、测试、代码审查和交付形成协作流程。
 
-### DevOps 与交付
-使用 Linux、Docker、Git、CI/CD、部署脚本和问题排查，让应用更容易运行、部署和维护。
+### 后端与数据工程
+使用 Java、Spring Boot、MyBatis、SQL、MySQL、Oracle 和 Redis，为 AI 应用构建可靠底座，关注接口设计、数据一致性、查询性能和服务可维护性。
 
-### 开发效率
-通过通用底座、自动化脚本、技术文档和小工具，减少重复劳动，让开发流程更高效。
+### 工程交付
+结合 Linux、Docker、Git、CI/CD、自动化和验证流程，让应用更容易部署、运行和持续改进。
 
 ## 🧰 技术栈与工具
 
-### 开发语言
+### AI Agent 与大模型
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agent-111827?style=flat-square&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Multi--Agent-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tool_Calling-475569?style=flat-square" />
 </p>
 
-### 后端与框架
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/Microservices-4B5563?style=flat-square" />
-</p>
-
-### 数据库与基础设施
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-### AI 与开发工具
+### 模型与 AI 开发工具
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCode-444444?style=flat-square" />
-  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+</p>
+
+### 工程技术栈
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
 ## ⭐ 精选项目
@@ -171,17 +176,19 @@
 ## 📈 GitHub 活动
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=transparent" alt="GitHub 统计" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cc-studio-hub&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="常用语言" />
+  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="连续贡献统计" />
-</div>
+<p align="center">
+  <a href="https://github.com/cc-studio-hub?tab=overview">在 GitHub 查看贡献活动</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cc-studio-hub?tab=repositories">浏览全部仓库</a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&theme=github-compact&hide_border=true" alt="GitHub 贡献活动图" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=flat-square&label=Followers" alt="GitHub 关注者" />
+  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=flat-square&label=Stars" alt="GitHub Stars" />
+</p>
 
 ## 🚀 最近在探索
 
