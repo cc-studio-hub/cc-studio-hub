@@ -159,7 +159,24 @@ For source code and engineering experiments, browse the [public GitHub repositor
 
 ## 📈 GitHub Activity
 
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILDING_IN_PUBLIC-AI_AGENT_%26_OPEN_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Building in public" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/cc-studio-hub?tab=overview">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
+  </a>
+  <a href="https://streak-stats.demolab.com/?user=cc-studio-hub">
+    <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  </a>
+</p>
+
 ### 🧑‍💻 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&bg_color=00000000&color=64748b&line=3b82f6&point=06b6d4&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
@@ -167,19 +184,17 @@ For source code and engineering experiments, browse the [public GitHub repositor
   <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
 </picture>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
-
 <p align="center">
-  <a href="https://github.com/cc-studio-hub?tab=overview">View contribution activity on GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/cc-studio-hub?tab=repositories">Explore repositories</a>
+  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=for-the-badge&logo=github&label=Followers&color=2563EB" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=for-the-badge&logo=github&label=Stars&color=0F766E" alt="GitHub stars" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=flat-square&label=Followers" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=flat-square&label=Stars" alt="GitHub stars" />
+  <a href="https://github.com/cc-studio-hub?tab=overview">View contribution activity</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cc-studio-hub?tab=repositories">Explore repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://cc-ai.website/projects">Explore my projects</a>
 </p>
 
 ## 🚀 Currently Exploring
