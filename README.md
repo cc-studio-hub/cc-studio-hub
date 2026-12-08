@@ -164,19 +164,11 @@ For source code and engineering experiments, browse the [public GitHub repositor
 </p>
 
 <p align="center">
-  <a href="https://github.com/cc-studio-hub?tab=overview">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
-  </a>
-  <a href="https://streak-stats.demolab.com/?user=cc-studio-hub">
-    <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-  </a>
+  <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </p>
 
 ### 🧑‍💻 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&bg_color=00000000&color=64748b&line=3b82f6&point=06b6d4&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
