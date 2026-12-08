@@ -159,7 +159,24 @@
 
 ## 📈 GitHub 活动
 
+<p align="center">
+  <img src="https://img.shields.io/badge/持续构建-BUILDING_IN_PUBLIC-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="持续公开构建" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/cc-studio-hub?tab=overview">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent" alt="GitHub 个人数据统计" />
+  </a>
+  <a href="https://streak-stats.demolab.com/?user=cc-studio-hub">
+    <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
+  </a>
+</p>
+
 ### 🧑‍💻 贡献活跃度
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&bg_color=00000000&color=64748b&line=3b82f6&point=06b6d4&area=true&hide_border=true" alt="GitHub 贡献活动趋势图" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
@@ -167,19 +184,17 @@
   <img alt="GitHub 贡献活跃度贪吃蛇动画" src="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
 </picture>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
-</div>
-
 <p align="center">
-  <a href="https://github.com/cc-studio-hub?tab=overview">在 GitHub 查看贡献活动</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/cc-studio-hub?tab=repositories">浏览全部仓库</a>
+  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=for-the-badge&logo=github&label=关注者&color=2563EB" alt="GitHub 关注者" />
+  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=for-the-badge&logo=github&label=Stars&color=0F766E" alt="GitHub Stars" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/cc-studio-hub?style=flat-square&label=Followers" alt="GitHub 关注者" />
-  <img src="https://img.shields.io/github/stars/cc-studio-hub?style=flat-square&label=Stars" alt="GitHub Stars" />
+  <a href="https://github.com/cc-studio-hub?tab=overview">查看贡献活动</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cc-studio-hub?tab=repositories">浏览全部仓库</a>
+  &nbsp;·&nbsp;
+  <a href="https://cc-ai.website/projects">浏览个人作品</a>
 </p>
 
 ## 🚀 最近在探索
