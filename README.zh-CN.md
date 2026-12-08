@@ -159,6 +159,14 @@
 
 ## 📈 GitHub 活动
 
+### 🧑‍💻 贡献活跃度
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub 贡献活跃度贪吃蛇动画" src="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
+</picture>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
 </div>
