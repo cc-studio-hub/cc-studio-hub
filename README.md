@@ -159,6 +159,14 @@ For source code and engineering experiments, browse the [public GitHub repositor
 
 ## 📈 GitHub Activity
 
+### 🧑‍💻 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake.svg">
+</picture>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
