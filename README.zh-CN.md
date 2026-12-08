@@ -164,19 +164,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cc-studio-hub?tab=overview">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=cc-studio-hub&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent" alt="GitHub 个人数据统计" />
-  </a>
-  <a href="https://streak-stats.demolab.com/?user=cc-studio-hub">
-    <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
-  </a>
+  <img height="165" src="https://streak-stats.demolab.com?user=cc-studio-hub&hide_border=true&theme=transparent" alt="GitHub 连续贡献统计" />
 </p>
 
 ### 🧑‍💻 贡献活跃度
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cc-studio-hub&bg_color=00000000&color=64748b&line=3b82f6&point=06b6d4&area=true&hide_border=true" alt="GitHub 贡献活动趋势图" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cc-studio-hub/cc-studio-hub/output/github-contribution-grid-snake-dark.svg">
